@@ -1,71 +1,54 @@
-# 👋 Welcome to My GitHub
+# Maelson M. Lima
 
-Welcome to my repository of innovative projects and ideas. Here, you'll find solutions in data science, artificial intelligence, automation, and more. I am always exploring new technologies to solve complex problems and create a positive impact.
+Arquiteto de plataformas de IA para privacidade e proteção de dados. Construo, na
+**[Bravonix](https://github.com/Bravonix-Privacy-Intelligence) / LGPDNOW**, a plataforma que ajuda
+empresas a cumprir a LGPD com agentes de IA, bases de conhecimento seguras e módulos de
+conformidade. Mais de 15 anos entre engenharia de software, dados e gestão de projetos.
 
----
-
-## 🚀 About Me
-
-I am a Data Scientist passionate about turning data into actionable insights and practical solutions. My expertise includes:
-
-- **Data Science**: Developing predictive models and conducting data analysis.
-- **Artificial Intelligence**: Implementing LLMs, generating models, NLP, and recommendation systems.
-- **Automation**: Creating efficient pipelines to optimize processes.
-- **Web Development**: Building projects with modern tools like Streamlit and API integration.
-
-I continuously seek to learn new skills and apply emerging technologies in my projects.
+📍 Campina Grande, PB · 🌐 [manalyticsai.com](https://manalyticsai.com)
 
 ---
 
-## 💡 Featured Projects
+## O que construo hoje
 
-### 🔗 [Intelligent Chatbot](https://github.com/LGPDNOW/BravoBot)
-Advanced chatbot system using Langchain, OpenAI, and FAISS for document consultation and contextual responses.
+Os sistemas da plataforma são privados (código de produto e dados de clientes). Em resumo:
 
-### 📊 [Healthcare Demand Prediction](https://github.com/LGPDNOW/SAUDE_ANALYSER)
-Predictive model to estimate demand for healthcare services in emergency care units (UPAs).
+- **BravoCore — motor de agentes e de bases de conhecimento.** Os módulos registram os próprios
+  agentes (prompt, ferramentas, formato da resposta) e executam sob demanda, com isolamento por
+  empresa, auditoria de toda chamada e webhooks. Bases de conhecimento com busca vetorial,
+  controle de acesso por base e por documento, e entrada rígida de arquivos: tipo checado pelo
+  conteúdo, sem macro, sem PDF ativo, contra bomba de compressão e com antivírus.
+- **Módulos de conformidade LGPD** sobre o motor: Maturidade LGPD, Governança Documental (com
+  assinatura digital ICP-Brasil e lacre pós-quântico), Inventário de dados e Framework de
+  conformidade, integrados por identidade única (Keycloak) e troca de token.
+- **BravoCode** — gateway de IA compatível com a API da OpenAI e CLI de desenvolvimento assistido.
 
-### 🌐 [Automated Analysis with H2O.ai](https://github.com/maellson/h2o_genai_training)
-Machine learning pipeline for analysis and forecasting using the H2O.ai platform.
+## Como trabalho
 
-### 🗺️ [FastAPi Connect](https://github.com/maellson/fastAPIconnect)
-system of connect APi using FastAPI.
+- Especificação antes do código: decisões em ADR, cenários BDD, testes falhando antes da
+  implementação.
+- Segurança e privacidade desde o desenho (LGPD, menor privilégio, dado pessoal cifrado,
+  auditoria).
+- Entrega contínua em Kubernetes com GitOps.
 
-### [H2o.ai Trainning](https://github.com/maellson/Curso_H2o)
-course h2o.ai ministred for universitys of Brazil
+## Tecnologias
 
+**Back-end:** Python · Django / DRF · Celery · FastAPI · PostgreSQL + pgvector · Redis
+**IA:** LLMs (OpenAI, watsonx, modelos abertos) · RAG · agentes · LangChain · OCR · Langfuse
+**Front-end:** TypeScript · React · Node
+**Infra:** Docker · Kubernetes (IBM Cloud) · ArgoCD · GitHub Actions · Keycloak · ClamAV
+**Dados:** análise de dados · machine learning · H2O.ai · geoprocessamento
 
-### [Pasrk Assit systems](https://github.com/cgparking/GParking)
-Parksystema assist development to Campina Grande's City from Brazil
----
+## Projetos públicos
 
+| Projeto | O quê |
+|---|---|
+| [tavily-lgpd-benchmark](https://github.com/maellson/tavily-lgpd-benchmark) | 100 buscas sobre LGPD por um gateway de busca: o que funciona e quanto consome |
+| [AssistenteContexto](https://github.com/maellson/AssistenteContexto) | assistente que lê documentos anexos e responde, resume e extrai informação |
+| [limpeza_dados_privacidade_ml](https://github.com/maellson/limpeza_dados_privacidade_ml) | limpeza de dados com foco em privacidade para machine learning |
+| [lgpdnowgpt](https://github.com/maellson/lgpdnowgpt) | especialistas de IA por área de conhecimento para a equipe LGPDNOW |
+| [Curso_H2o](https://github.com/maellson/Curso_H2o) | exemplos do curso de IA com H2O.ai ministrado em universidades |
 
-### [eccomerce](https://github.com/maellson/ecommerce)
-ecommerce developmente in PHP
+## Contato
 
-## 🛠️ Technologies and Tools
-
-![Python](https://img.shields.io/badge/-Python-3776AB?logo=python&logoColor=white&style=flat)
-![SQL](https://img.shields.io/badge/-SQL-4479A1?logo=postgresql&logoColor=white&style=flat)
-![Streamlit](https://img.shields.io/badge/-Streamlit-FF4B4B?logo=streamlit&logoColor=white&style=flat)
-![LangChain](https://img.shields.io/badge/-LangChain-5A67D8?style=flat)
-![H2O.ai](https://img.shields.io/badge/-H2O.ai-00C853?style=flat)
-![Docker](https://img.shields.io/badge/-Docker-2496ED?logo=docker&logoColor=white&style=flat)
-![PostgreSQL](https://img.shields.io/badge/-PostgreSQL-336791?logo=postgresql&logoColor=white&style=flat)
-![Scikit-Learn](https://img.shields.io/badge/-Scikit--Learn-F7931E?logo=scikit-learn&logoColor=white&style=flat)
-![PHP](https://img.shields.io/badge/-PHP-777BB4?logo=php&logoColor=white&style=flat)
-![JavaScript](https://img.shields.io/badge/-JavaScript-F7DF1E?logo=javascript&logoColor=black&style=flat)
-![Keras](https://img.shields.io/badge/-Keras-D00000?logo=keras&logoColor=white&style=flat)
-
----
-
-## 🌟 Let's Collaborate!
-
-Feel free to explore my repositories and contribute your ideas. If you are interested in collaborating or want to discuss new opportunities, reach out:
-
-📧 **Email**: [maelson@manalyticsai.com](mailto:maelson@manalyticsai.com)  
-🌐 **LinkedIn**: [https://www.linkedin.com/in/maelson-marques-620896101/](https://www.linkedin.com/in/maelson-marques-620896101/)
-
----
-
-⭐ **Don't forget to star the projects you liked!** ⭐
+Abra uma issue num dos projetos ou fale comigo pelo site.
