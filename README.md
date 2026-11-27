@@ -33,11 +33,11 @@ Os sistemas da plataforma são privados (código de produto e dados de clientes)
 
 ## Tecnologias
 
-**Back-end:** Python · Django / DRF · Celery · FastAPI · PostgreSQL + pgvector · Redis
-**IA:** LLMs (OpenAI, watsonx, modelos abertos) · RAG · agentes · LangChain · OCR · Langfuse
-**Front-end:** TypeScript · React · Node
-**Infra:** Docker · Kubernetes (IBM Cloud) · ArgoCD · GitHub Actions · Keycloak · ClamAV
-**Dados:** análise de dados · machine learning · H2O.ai · geoprocessamento
+- **Back-end:** Python · Django / DRF · Celery · FastAPI · PostgreSQL + pgvector · Redis
+- **IA:** LLMs (OpenAI, watsonx, modelos abertos) · RAG · agentes · LangChain · OCR · Langfuse
+- **Front-end:** TypeScript · React · Node
+- **Infra:** Docker · Kubernetes (IBM Cloud) · ArgoCD · GitHub Actions · Keycloak · ClamAV
+- **Dados:** análise de dados · machine learning · H2O.ai · geoprocessamento
 
 ## Projetos públicos
 
